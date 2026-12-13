@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": 1,
+    "name": "Goa",
+    "slug": "goa",
+    "country": "India",
+    "description": "Enjoy beautiful beaches, sunsets and exciting water activities.",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800"
+  },
+  {
+    "id": 2,
+    "name": "Manali",
+    "slug": "manali",
+    "country": "India",
+    "description": "Explore snowy mountains, valleys and peaceful landscapes.",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800"
+  },
+  {
+    "id": 3,
+    "name": "Jaipur",
+    "slug": "jaipur",
+    "country": "India",
+    "description": "Discover royal palaces, forts and colourful markets.",
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800"
+  },
+  {
+    "id": 4,
+    "name": "Paris",
+    "slug": "paris",
+    "country": "France",
+    "description": "Experience beautiful architecture, museums and romantic streets.",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800"
+  },
+  {
+    "id": 5,
+    "name": "Bali",
+    "slug": "bali",
+    "country": "Indonesia",
+    "description": "Relax among tropical beaches, temples and green landscapes.",
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800"
+  },
+  {
+    "id": 6,
+    "name": "Dubai",
+    "slug": "dubai",
+    "country": "UAE",
+    "description": "Explore modern architecture, shopping and desert adventures.",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800"
+  }
+]
